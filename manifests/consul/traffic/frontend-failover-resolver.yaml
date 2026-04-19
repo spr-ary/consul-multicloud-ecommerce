@@ -1,0 +1,12 @@
+apiVersion: consul.hashicorp.com/v1alpha1
+kind: ServiceResolver
+metadata:
+  name: frontend
+  namespace: ecommerce
+spec:
+  failover:
+    "*":
+      targets:
+        - peer: cluster-b
+          service: frontend
+          namespace: ecommerce

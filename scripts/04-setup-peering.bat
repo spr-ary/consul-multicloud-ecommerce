@@ -1,0 +1,6 @@
+@echo off
+echo Applying peering acceptor...
+kubectl apply -f manifests\consul\peering\peering-acceptor.yaml
+
+echo Applying peering dialer...
+kubectl apply -f manifests\consul\peering\peering-dialer.yaml

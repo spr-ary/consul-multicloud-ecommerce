@@ -1,0 +1,6 @@
+@echo off
+echo Applying exported services...
+kubectl apply -f manifests\consul\traffic\exported-services.yaml
+
+echo Applying service resolver failover...
+kubectl apply -f manifests\consul\traffic\frontend-failover-resolver.yaml

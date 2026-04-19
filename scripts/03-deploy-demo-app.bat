@@ -1,0 +1,9 @@
+@echo off
+echo Creating ecommerce namespace...
+kubectl create namespace ecommerce
+
+echo Enabling Consul sidecar injection...
+kubectl label namespace ecommerce consul.hashicorp.com/connect-inject=true --overwrite
+
+echo Deploying Online Boutique manifests...
+kubectl apply -n ecommerce -f manifests\app\release
