@@ -1,0 +1,80 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+.history/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+
+# Env / secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.json
+!package*.json
+!tsconfig*.json
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+
+# Google Cloud SDK / installer files
+google-cloud-sdk/
+GoogleCloudSDKInstaller.exe
+install_google_cloud_sdk.bat
+install_mode
+uninstaller.exe
+supercloud-16x16.ico
+
+# Gcloud local config / credentials
+.gcloud/
+config_default
+adc.json
+application_default_credentials.json
+
+# Kubernetes generated files
+kubeconfig
+*.kubeconfig
+
+# Helm / temp artifacts
+*.tgz
+
+# Screenshots or exports you do NOT want in git
+# Uncomment if needed
+# *.png
+# *.jpg
+# *.jpeg
+
+# Node
+node_modules/
+
+# Misc temp files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo

@@ -2,6 +2,11 @@ global:
   name: consul
   peering:
     enabled: true
+  tls:
+    enabled: true
+    enableAutoEncrypt: true
+  acls:
+    manageSystemACLs: true
 
 server:
   replicas: 1
@@ -10,9 +15,16 @@ server:
 connectInject:
   enabled: true
   default: true
+  apiGateway:
+    manageExternalCRDs: false
+    manageNonStandardCRDs: true
 
 controller:
   enabled: true
 
 ui:
   enabled: true
+
+meshGateway:
+  enabled: true
+  replicas: 1
